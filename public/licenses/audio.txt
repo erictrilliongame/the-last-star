@@ -1,0 +1,29 @@
+The Last Star
+buttonsound.mp3 is the supplied button recording. countdown.mp3 was edited from the supplied clock.wav. No third-party license is asserted for these files.
+
+Other local sound recordings sourced from Freesound on 22–23 December 2026.
+Each creator marked the original recording CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+piano.mp3 and drift.mp3
+Free Cinematic Emotional Piano [92bpm] [D Major] by deadrobotmusic
+https://freesound.org/people/deadrobotmusic/sounds/668907/
+Trimmed, retuned and reverberated. The ambient stem is a spectral reworking of the chords.
+
+stellate.mp3
+Windchime Chord 4 [D Major I Think] by deadrobotmusic
+https://freesound.org/people/deadrobotmusic/sounds/654709/
+
+passage.mp3
+Soft Synth Whoosh and Impact Sci fi by doudar41
+https://freesound.org/people/doudar41/sounds/728523/
+
+gravity.mp3
+Cinematic Rumble by qubodup
+https://freesound.org/people/qubodup/sounds/184936/
+
+infall.mp3
+Bright Cinematic Boom (Slow Reverb) by cookies+policy
+https://freesound.org/people/cookies%2Bpolicy/sounds/555243/
+
+Effects were edited for length, envelope, pitch, filtering, reverb and level. The boom plays in reverse.

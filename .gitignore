@@ -1,0 +1,16 @@
+node_modules/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+*.ndjson
+*.key
+*.pem
+*.p12
+*.crt
+*.bak
+*.sql
+*.sqlite*
+*.db
+*.tsbuildinfo

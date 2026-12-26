@@ -1,0 +1,17 @@
+Galaxy Scene by Riotters R&D
+https://riotters.dev/galaxy-scene
+https://riotters.com
+
+The starting point for this adaptation is the supplied GalaxyScene.tsx
+export. Its original sinkhole, five arms, camera and color palette are
+the default view. The eight shape functions, Three.js material and bloom
+are adapted in src/engine/galaxy.ts.
+
+The Last Star adds a camera flight, a separate projected orbit for released
+stars, adaptive detail, preview controls and a timed final collapse.
+The Canvas fallback projects the same eight surface profiles. The
+light sprites in src/engine/light.ts use the scene colors and the two
+Gaussian terms from its dot shader.
+
+This is a source credit. The CC0 audio dedication in audio.txt applies
+only to the recordings. The scene remains subject to its own terms.
